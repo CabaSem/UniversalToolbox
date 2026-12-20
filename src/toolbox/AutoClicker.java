@@ -112,13 +112,13 @@ public class AutoClicker extends Alat {
 
             status.setText("Pocetak za 2 sekunde...");
 
-            stoperica = new Timer(100, e -> {
+            stoperica = new Timer(100, _ -> {
                 osveziVreme();
             });
 
             stoperica.start();
 
-            timer = new Timer(interval, e -> {
+            timer = new Timer(interval, _ -> {
 
                 PointerInfo pokazivac =
                     MouseInfo.getPointerInfo();
@@ -318,7 +318,7 @@ public class AutoClicker extends Alat {
             }
         });
 
-        resetuj.addActionListener(e -> {
+        resetuj.addActionListener(_ -> {
 
             if (timer != null && timer.isRunning()) {
 
@@ -413,7 +413,7 @@ public class AutoClicker extends Alat {
 
         status = kreirajLabel("Status: Spreman");
 
-        kontrola.addActionListener(e -> {
+        kontrola.addActionListener(_ -> {
 
             if (timer != null && timer.isRunning()) {
 
@@ -445,7 +445,7 @@ public class AutoClicker extends Alat {
             }
         });
 
-        test.addActionListener(e -> {
+        test.addActionListener(_ -> {
 
             otvoriTestProzor(panel);
 

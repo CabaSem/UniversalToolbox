@@ -97,7 +97,7 @@ public class KonvertorJedinica extends Alat {
             new Font("Segoe UI", Font.BOLD, 20)
         );
 
-        konvertujDugme.addActionListener(e -> {
+        konvertujDugme.addActionListener(_ -> {
 
             try {
 

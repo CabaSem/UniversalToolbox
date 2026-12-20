@@ -170,7 +170,7 @@ public class GeneratorLozinke extends Alat {
         JLabel status = new JLabel(" ");
         status.setForeground(Color.WHITE);
 
-        generisiDugme.addActionListener(e -> {
+        generisiDugme.addActionListener(_ -> {
 
             try {
 
@@ -205,7 +205,7 @@ public class GeneratorLozinke extends Alat {
             }
         });
 
-        kopiraj.addActionListener(e -> {
+        kopiraj.addActionListener(_ -> {
 
             if (!rezultat.getText().isEmpty()) {
 

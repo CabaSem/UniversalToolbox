@@ -91,7 +91,7 @@ public class Kalkulator extends Alat {
             new Font("Segoe UI", Font.BOLD, 20)
         );
 
-        izracunajDugme.addActionListener(e -> {
+        izracunajDugme.addActionListener(_ -> {
 
             try {
 

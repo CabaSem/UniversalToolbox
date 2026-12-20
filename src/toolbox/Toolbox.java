@@ -6,6 +6,8 @@ import java.awt.event.*;
 import java.util.ArrayList;
 
 public class Toolbox extends JFrame {
+	
+	private static final long serialVersionUID = 1L;
 
     private final ArrayList<Alat> alati = new ArrayList<>();
 
@@ -199,7 +201,7 @@ public class Toolbox extends JFrame {
             }
         });
 
-        dugme.addActionListener(e -> {
+        dugme.addActionListener(_ -> {
 
             prikaziAlat(alat, dugme);
 

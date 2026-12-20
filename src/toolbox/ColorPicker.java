@@ -103,7 +103,7 @@ public class ColorPicker extends Alat {
 
     private void pokreni(JPanel panel) {
 
-        timer = new Timer(100, e -> {
+        timer = new Timer(100, _ -> {
             ocitajBoju(panel);
         });
 
@@ -256,7 +256,7 @@ public class ColorPicker extends Alat {
         status = new JLabel("Status: Spreman");
         status.setForeground(Color.WHITE);
 
-        kontrola.addActionListener(e -> {
+        kontrola.addActionListener(_ -> {
 
             if (timer != null && timer.isRunning()) {
 
@@ -268,7 +268,7 @@ public class ColorPicker extends Alat {
             }
         });
 
-        kopirajHex.addActionListener(e -> {
+        kopirajHex.addActionListener(_ -> {
 
             kopiraj(
                 izabranaBoja == null
@@ -277,7 +277,7 @@ public class ColorPicker extends Alat {
             );
         });
 
-        kopirajRGB.addActionListener(e -> {
+        kopirajRGB.addActionListener(_ -> {
 
             kopiraj(
                 izabranaBoja == null
