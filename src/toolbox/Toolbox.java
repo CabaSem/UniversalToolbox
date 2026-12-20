@@ -29,6 +29,8 @@ public class Toolbox extends JFrame {
         getContentPane().setBackground(pozadina);
 
         alati.add(new Kalkulator());
+        alati.add(new KonvertorJedinica());
+        alati.add(new KonvertorTemperature());
 
         kreirajMeni();
         kreirajGlavniPanel();
