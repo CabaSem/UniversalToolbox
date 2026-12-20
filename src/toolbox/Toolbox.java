@@ -32,6 +32,7 @@ public class Toolbox extends JFrame {
         alati.add(new KonvertorJedinica());
         alati.add(new KonvertorTemperature());
         alati.add(new GeneratorLozinke());
+        alati.add(new AutoClicker());
 
         kreirajMeni();
         kreirajGlavniPanel();
