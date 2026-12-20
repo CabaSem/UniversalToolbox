@@ -8,7 +8,10 @@ public class Main {
 
         SwingUtilities.invokeLater(() -> {
 
+            Tema.postaviTemu();
+
             Toolbox toolbox = new Toolbox();
+
             toolbox.setVisible(true);
 
         });
